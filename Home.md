@@ -1,0 +1,1 @@
+Find URL to download user-contributed docsets from https://contrib.kapeli.com (https://github.com/Kapeli/Dash-User-Contributions/tree/master/docsets) to zeal at http://zealusercontributions.herokuapp.com/docsets/JUnit4.xml
